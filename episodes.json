@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2902565,
+      "title": "692: Extrapodd – Till slut en ny regering",
+      "description": "Riksdagen har röstat ja i måndagens statsministeromröstning och det blir en ny Kristersson-regering – i kölvattnet av Centerns partikaos.",
+      "url": "https://www.sverigesradio.se/avsnitt/2902565",
+      "published": "2026-11-30T17:05:00Z"
+    },
+    {
       "id": 2901886,
       "title": "690: Centerns falanger oense in i det sista",
       "description": "Slitningarna inom Centern märks allt mer och frågan är nu vilken väg de ska välja? Samtidigt fortsätter de rödgröna partierna att bråka med varandra.",
@@ -63,13 +70,6 @@
       "description": "Ett väntat NEJ i statsministeromröstningen – nu är det Ulf Kristerssons tur. Men har några röda linjer flyttats som förändrat spelplanen?",
       "url": "https://www.sverigesradio.se/avsnitt/2893977",
       "published": "2026-11-03T19:30:00Z"
-    },
-    {
-      "id": 2893695,
-      "title": "682: Extrapodd – En oväntad statsministeromröstning",
-      "description": "Talmannen drog fram en ny statsministerkandidat ur rockärmen, men varför surar alla när ingen ställer upp frivilligt?",
-      "url": "https://www.sverigesradio.se/avsnitt/2893695",
-      "published": "2026-10-30T13:03:00Z"
     }
   ]
 }
