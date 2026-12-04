@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2903476,
+      "title": "693: Budgeten kan bli den nya regeringens första kris",
+      "description": "Kommer Sverigedemokraterna ställa till med regeringskaos vid budgetomröstningen? Hur sårigt är det inom Centerpartiet? Och dags för nya ministrar.",
+      "url": "https://www.sverigesradio.se/avsnitt/2903476",
+      "published": "2026-12-03T17:05:00Z"
+    },
+    {
       "id": 2902565,
       "title": "692: Extrapodd – Till slut en ny regering",
       "description": "Riksdagen har röstat ja i måndagens statsministeromröstning och det blir en ny Kristersson-regering – i kölvattnet av Centerns partikaos.",
@@ -63,13 +70,6 @@
       "description": "Ulf Kristersson sonderar och lockar på Elisabeth Thand Ringqvist. Även Magdalena Andersson jagar Centern. Hur länge kan Centerpartiet stå still i mitten? ",
       "url": "https://www.sverigesradio.se/avsnitt/2895048",
       "published": "2026-11-05T17:05:00Z"
-    },
-    {
-      "id": 2893977,
-      "title": "683: Extrapodd – Över till Ulf Kristersson",
-      "description": "Ett väntat NEJ i statsministeromröstningen – nu är det Ulf Kristerssons tur. Men har några röda linjer flyttats som förändrat spelplanen?",
-      "url": "https://www.sverigesradio.se/avsnitt/2893977",
-      "published": "2026-11-03T19:30:00Z"
     }
   ]
 }
