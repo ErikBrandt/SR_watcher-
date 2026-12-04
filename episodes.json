@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2903556,
+      "title": "694: Extrapodd – Ulf Kristerssons nya laguppställning",
+      "description": "Både färska och beprövade namn i den nya regeringen, vilka är ministrarna? Det blir en borglig regering, hur mycket skuggas den av Sverigedemokraterna? ",
+      "url": "https://www.sverigesradio.se/avsnitt/2903556",
+      "published": "2026-12-04T15:10:00Z"
+    },
+    {
       "id": 2903476,
       "title": "693: Budgeten kan bli den nya regeringens första kris",
       "description": "Kommer Sverigedemokraterna ställa till med regeringskaos vid budgetomröstningen? Hur sårigt är det inom Centerpartiet? Och dags för nya ministrar.",
@@ -63,13 +70,6 @@
       "description": "Sverigedemokraterna släpper fram en borgerlig regering. Centerpartiet svarar att de vill se vad som bjuds från båda sidorna och Moderaterna behöver mer tid.",
       "url": "https://www.sverigesradio.se/avsnitt/2895465",
       "published": "2026-11-06T16:05:00Z"
-    },
-    {
-      "id": 2895048,
-      "title": "684: Nästan alla vill leka med Centern",
-      "description": "Ulf Kristersson sonderar och lockar på Elisabeth Thand Ringqvist. Även Magdalena Andersson jagar Centern. Hur länge kan Centerpartiet stå still i mitten? ",
-      "url": "https://www.sverigesradio.se/avsnitt/2895048",
-      "published": "2026-11-05T17:05:00Z"
     }
   ]
 }
