@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2904915,
+      "title": "695: Sverigedemokraterna visar vilken makt deras mandat ger",
+      "description": "Regeringen fick igenom budgeten tack vare Sverigedemokraterna. Vad tycker Centern om SD-stödet? Förekom det avsiktlig förvirring kring förhandlingarna?",
+      "url": "https://www.sverigesradio.se/avsnitt/2904915",
+      "published": "2026-12-10T17:05:00Z"
+    },
+    {
       "id": 2903556,
       "title": "694: Extrapodd – Ulf Kristerssons nya laguppställning",
       "description": "Både färska och beprövade namn i den nya regeringen, vilka är ministrarna? Det blir en borglig regering men hur mycket skuggas den av Sverigedemokraterna? ",
@@ -63,13 +70,6 @@
       "description": "Vänsterpartiet vill att Centern bekänner färg. Varför grälar de rödgröna inför öppen ridå? Hur går det med totalpaketen och vem blir glad av en greige budget?",
       "url": "https://www.sverigesradio.se/avsnitt/2897043",
       "published": "2026-11-12T17:05:00Z"
-    },
-    {
-      "id": 2895465,
-      "title": "685: Extrapodd – Åkesson, Thand Ringqvist och Kristersson",
-      "description": "Sverigedemokraterna släpper fram en borgerlig regering. Centerpartiet svarar att de vill se vad som bjuds från båda sidorna och Moderaterna behöver mer tid.",
-      "url": "https://www.sverigesradio.se/avsnitt/2895465",
-      "published": "2026-11-06T16:05:00Z"
     }
   ]
 }
