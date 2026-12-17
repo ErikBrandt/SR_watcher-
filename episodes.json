@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2907701,
+      "title": "696: Socialdemokraternas eftervalskris",
+      "description": "Socialdemokraterna försöker hitta sin väg framåt efter ett historiskt dåligt val och en misslyckad regeringsbildning.",
+      "url": "https://www.sverigesradio.se/avsnitt/2907701",
+      "published": "2026-12-17T17:05:00Z"
+    },
+    {
       "id": 2904915,
       "title": "695: Sverigedemokraterna visar vilken makt deras mandat ger",
       "description": "Regeringen fick igenom budgeten tack vare Sverigedemokraterna. Vad tycker Centern om SD-stödet? Förekom det avsiktlig förvirring kring förhandlingarna?",
@@ -63,13 +70,6 @@
       "description": "Får en vecka till - men talmannen kräver att julen fredas.",
       "url": "https://www.sverigesradio.se/avsnitt/2898601",
       "published": "2026-11-17T16:30:00Z"
-    },
-    {
-      "id": 2897043,
-      "title": "686: Vänsterkrav, totalpaket och en greige budget",
-      "description": "Vänsterpartiet vill att Centern bekänner färg. Varför grälar de rödgröna inför öppen ridå? Hur går det med totalpaketen och vem blir glad av en greige budget?",
-      "url": "https://www.sverigesradio.se/avsnitt/2897043",
-      "published": "2026-11-12T17:05:00Z"
     }
   ]
 }
