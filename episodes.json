@@ -2,6 +2,13 @@
   "program": "Det politiska spelet",
   "episodes": [
     {
+      "id": 2909191,
+      "title": "697: En överdriven kram och stenhårda röda linjer",
+      "description": "Vilken är årets politiska händelse? Centerns sidbyte, Vänsterpartiets krav eller Sverigedemokraternas och Liberalernas kram? Och CUF-spöket fortsätter gäcka C.",
+      "url": "https://www.sverigesradio.se/avsnitt/2909191",
+      "published": "2026-12-24T15:15:00Z"
+    },
+    {
       "id": 2907701,
       "title": "696: Socialdemokraternas eftervalskris",
       "description": "Efter ett historiskt dåligt val och en misslyckad regeringsbildning försöker Socialdemokraterna hitta en väg framåt. Hur går det egentligen?",
@@ -63,13 +70,6 @@
       "description": "Centerpartiet har fått totalpaket från både höger och vänster. De har valt det vänstra alternativet men lockropen från höger hörs fortfarande. Vad händer nu? ",
       "url": "https://www.sverigesradio.se/avsnitt/2900760",
       "published": "2026-11-19T17:05:00Z"
-    },
-    {
-      "id": 2898601,
-      "title": "687: Extrapodd – Kristersson vill ge C mer tid",
-      "description": "Får en vecka till - men talmannen kräver att julen fredas.",
-      "url": "https://www.sverigesradio.se/avsnitt/2898601",
-      "published": "2026-11-17T16:30:00Z"
     }
   ]
 }
